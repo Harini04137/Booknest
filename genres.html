@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Genres | BookNest</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="logo">📚 Book<span>Nest</span></div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="genres.html" class="active">Genres</a>
+      <a href="my-shelf.html">My Shelf</a>
+    </nav>
+  </header>
+
+  <main class="page">
+    <h1>Explore Books by Genre</h1>
+    <p class="subtitle">Choose a genre and discover books added by readers.</p>
+
+    <div class="genre-filter">
+      <button class="genre-btn active" data-genre="All">All</button>
+      <button class="genre-btn" data-genre="Fiction">Fiction</button>
+      <button class="genre-btn" data-genre="Mystery">Mystery</button>
+      <button class="genre-btn" data-genre="Fantasy">Fantasy</button>
+      <button class="genre-btn" data-genre="Science">Science</button>
+      <button class="genre-btn" data-genre="Romance">Romance</button>
+      <button class="genre-btn" data-genre="Self-Help">Self-Help</button>
+    </div>
+
+    <div id="genreBooks" class="book-grid"></div>
+  </main>
+
+  <footer>
+    <p>© 2026 BookNest | A Student Project</p>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

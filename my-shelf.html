@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Shelf | BookNest</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="logo">📚 Book<span>Nest</span></div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="genres.html">Genres</a>
+      <a href="my-shelf.html" class="active">My Shelf</a>
+    </nav>
+  </header>
+
+  <main class="page">
+    <h1>My Reading Shelf</h1>
+    <p class="subtitle">Add books and organise your reading journey.</p>
+
+    <section class="form-card">
+      <h2>Add a New Book</h2>
+
+      <form id="bookForm">
+        <label>Book Title</label>
+        <input type="text" id="title" placeholder="Enter book title" required />
+
+        <label>Author</label>
+        <input type="text" id="author" placeholder="Enter author name" required />
+
+        <label>Genre</label>
+        <select id="genre" required>
+          <option value="">Select genre</option>
+          <option>Fiction</option>
+          <option>Mystery</option>
+          <option>Fantasy</option>
+          <option>Science</option>
+          <option>Romance</option>
+          <option>Self-Help</option>
+        </select>
+
+        <label>Reading Status</label>
+        <select id="status" required>
+          <option value="">Select status</option>
+          <option value="To Be Read">To Be Read</option>
+          <option value="Ongoing">Ongoing</option>
+          <option value="Completed">Completed</option>
+        </select>
+
+        <label>Rating</label>
+        <select id="rating">
+          <option value="">No rating yet</option>
+          <option value="1">★☆☆☆☆</option>
+          <option value="2">★★☆☆☆</option>
+          <option value="3">★★★☆☆</option>
+          <option value="4">★★★★☆</option>
+          <option value="5">★★★★★</option>
+        </select>
+
+        <label>Comment</label>
+        <textarea id="comment" rows="3" placeholder="Write your thoughts about this book"></textarea>
+
+        <label class="checkbox-label">
+          <input type="checkbox" id="isPublic" />
+          Make this comment public
+        </label>
+
+        <button type="submit" class="btn primary">Add Book</button>
+      </form>
+    </section>
+
+    <section>
+      <h2>My Books</h2>
+
+      <div class="shelf-filters">
+        <button class="filter-btn active" data-status="All">All</button>
+        <button class="filter-btn" data-status="To Be Read">To Be Read</button>
+        <button class="filter-btn" data-status="Ongoing">Ongoing</button>
+        <button class="filter-btn" data-status="Completed">Completed</button>
+      </div>
+
+      <div id="shelfBooks" class="book-grid"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 BookNest | A Student Project</p>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
